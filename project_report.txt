@@ -1,0 +1,100 @@
+# CPU Zamanlama Projesi Raporu
+
+**Ders:** İşletim Sistemleri  
+**Öğrenci:** Kortay Kıvanç Köktürk  
+**Tarih:** 09.12.2025 - 14.12.2025 arası yapılmıştır
+
+---
+
+## 1. Giriş
+
+Bu projede farklı CPU zamanlama algoritmalarının performansları karşılaştırılmıştır:
+- FCFS (First Come First Served)
+- SJF Preemptive (Shortest Remaining Time First)
+- SJF Non-Preemptive
+- Round Robin (RR)
+- Priority Preemptive
+- Priority Non-Preemptive
+
+Amaç, bu algoritmaların süreç listeleri üzerindeki girdiler açısından karşılaştırılmasıdır.
+
+---
+
+## 2. Problem Tanımı ve Girdi Dosyaları
+
+Projede iki farklı senaryo kullanılmıştır ödev1 ve ödev2 olarak.
+
+Her dosyada süreçler aşağıdaki alanlarla tanımlanmıştır:
+- Process_ID
+- Arrival_Time
+- CPU_Burst_Time
+- Priority
+
+---
+
+## 3. Uygulanan Zamalnama Algortmaları
+
+Bu bölümde algoritmalar kısaca tanımlanır
+
+## a - FCFS (First Come First Served)
+
+- Süreçler, geliş zamanına göre sıralanır.
+- İlk gelen süreç, önce tamamlanana kadar çalıştırılır.
+
+## b- SJF Non-Preemptive
+
+- Hazır kuyruktaki süreçler arasından yapış süresi en küçük olan seçilir. (burst)
+- Çalışan süreç bitene kadar kesilmez.  
+
+## c - SJF Preemptive (Shortest Remaining Time First)
+
+- Her zaman kalan CPU süresi en az olan süreç çalıştırılır.
+- Yeni gelen bir süreç, kalan süresi daha küçükse çalışan süreci kesebilir.
+
+## d-  Round Robin (RR)
+
+- Tüm süreçler bir kuyruğa alınır.
+- Her sürece sabit bir zaman dilimi (quantum, örn: 4) verilir.
+- Quantum dolunca süreç, kalan süresi varsa kuyruğun sonuna atılır.
+
+## e- Priority Non-Preemptive
+
+- Hazır kuyruktaki süreçler arasından **önceliği (priority) en yüksek** olan seçilir.
+- Çalışan süreç bitene kadar kesilmez.
+
+## f-  Priority Preemptive
+
+- Her zaman hazır süreçler arasından önceliği en yüksek olan çalıştırılır.
+- Daha yüksek öncelikli bir süreç geldiğinde, çalışan süreç kesilebilir.
+
+---
+
+## 4. Deneysel Kurulum
+
+- Python ile yapilmitir.
+- Bağlam değiştirme maliyeti: 0.001 birim zaman olarak alınmıştır.
+
+
+- Throughput, T = 50, 100, 150, 200 için tamamlanan süreç sayısı olarak hesaplanmıştır.
+
+---
+
+## 5 FCFS – Case 1 Zaman Çizelgesi
+
+Aşağıda FCFS algoritması için Case 1 zaman çizelgesinin bir bölümü verilmiştir:
+
+[ 0 ] - - P001 - - [ 1 ]
+[ 1 ] - - IDLE - - [ 2 ]
+[ 2 ] - - P002 - - [ 4 ]
+[ 4 ] - - P003 - - [ 7 ]
+...
+[ 2081 ] - - P200 - - [ 2101 ]
+## – Case 2 Zaman Çizelgesi
+
+[ 0 ] - - P001 - - [ 4 ]
+[ 4 ] - - P002 - - [ 11 ]
+[ 11 ] - - P003 - - [ 21 ]
+...
+[ 1049 ] - - P100 - - [ 1050 ]
+
+## 6 pr

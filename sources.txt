@@ -1,0 +1,10 @@
+https://www.geeksforgeeks.org/python/read-a-file-line-by-line-in-python/
+-> for learning how to read a text file line by line in Python 
+
+https://www.geeksforgeeks.org/operating-systems/cpu-scheduling-in-operating-systems/
+-> for general information about CPU scheduling algorism
+
+https://www.geeksforgeeks.org/operating-systems/cpu-scheduling-criteria/
+-> for understanding performance metrics like waiting time
+
+-> AI (GPT 5.1) for finding out a lot about these resources 
